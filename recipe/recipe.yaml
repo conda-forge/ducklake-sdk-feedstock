@@ -1,5 +1,5 @@
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: ducklake-sdk
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/ducklake-sdk/ducklake_sdk-${{ version }}.tar.gz
-  sha256: 3a79023a9840d878344b5be9b7fd875043f543bfca6648ecfb1d075304ca6961
+  sha256: fbe2784e899d76e436d6677ea9eb87f58fd80dacd34321804c341c94230b76fb
 
 build:
   number: 0
